@@ -38,6 +38,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <a href="/docs/">How to use</a>
               {" · "}
               <a href="https://github.com/Romstar/auth-chaser">Source</a>
+              {" · "}
+              <a href="https://dripdm.com?ref=auth-chaser" target="_blank" rel="noopener noreferrer">
+                DripDM
+              </a>
             </div>
           </footer>
         </div>
